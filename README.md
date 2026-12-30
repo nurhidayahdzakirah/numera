@@ -329,4 +329,4 @@ Repository tersebut berisi berkas aplikasi, model, notebook eksperimen, dan hasi
 ---
 ## Tautan Demo Langsung:
 
-[https://numera-app.streamlit.app/](url)
+[https://numera-app.streamlit.app/](https://numera-app.streamlit.app/)

@@ -327,5 +327,6 @@ Kode sumber Numera dapat diakses melalui GitHub: [nurhidayahdzakirah/numera](htt
 Repository tersebut berisi berkas aplikasi, model, notebook eksperimen, dan hasil evaluasi yang tersedia pada proyek.
 
 ---
-## TAUTAN DEMO LANGSUNG:
+## Tautan Demo Langsung:
+
 [https://numera-app.streamlit.app/](url)
